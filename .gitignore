@@ -1,0 +1,99 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter ─────────────────────────────────────────────
+.ipynb_checkpoints/
+*.nbconvert/
+
+# ── 数据集 ──────────────────────────────────────────────
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.hdf5
+*.h5
+
+# ── 模型权重 / 检查点 ────────────────────────────────────
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+*.bin
+*.safetensors
+*.ckpt
+checkpoints/
+weights/
+models/
+runs/
+
+# ── 二进制 / 媒体文件 ────────────────────────────────────
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.webp
+*.ico
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+
+# ── 打包压缩文件 ─────────────────────────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ── 序列化 / pickle ──────────────────────────────────────
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# ── macOS ────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# ── IDE / 编辑器 ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── 虚拟环境 ─────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env
+
+# ── 日志 / 临时文件 ──────────────────────────────────────
+*.log
+*.tmp
+*.bak
+tmp/
+temp/
+
+# ── PDF 文件保留（不忽略）────────────────────────────────
+# !*.pdf  ← PDF 默认不在忽略列表内，无需显式豁免
